@@ -1,6 +1,6 @@
 # YTT 碩論網站 — 編輯說明
 
-網站網址：<https://ytt8.github.io/ytt-thesis/>
+網站網址：<https://ytt88.github.io/ytt-thesis/>
 
 這個網站的所有內容都是 **Markdown（.md）文字檔**，放在 `content/` 資料夾裡。
 你**不需要會寫程式**：在 GitHub 網頁上修改文字、按存檔，等 1～2 分鐘，網站就會自動更新。
@@ -197,11 +197,11 @@ ytt-thesis/
 
 ## 第一次發布到 GitHub Pages
 
-1. 登入 GitHub（帳號 `ytt8`），右上角 **＋ → New repository**，名稱填 `ytt-thesis`，選 **Public**，按 **Create repository**。
+1. 登入 GitHub（帳號 `ytt88`），右上角 **＋ → New repository**，名稱填 `ytt-thesis`，選 **Public**，按 **Create repository**。
 2. 在新 repo 頁面點 **uploading an existing file**，把 `ytt-thesis-site` 資料夾**裡面的所有東西**（不是資料夾本身）拖進去，按 **Commit changes**。
    - 注意 `.nojekyll` 這個檔案也要上傳（它是隱藏檔，若拖不進去，可以在 GitHub 用 **Add file → Create new file** 建一個空的、檔名叫 `.nojekyll`）。
 3. 到 repo 的 **Settings → Pages**，Source 選 **Deploy from a branch**，Branch 選 **main**、資料夾選 **/(root)**，按 **Save**。
-4. 等 1～3 分鐘，打開 <https://ytt8.github.io/ytt-thesis/> 就能看到網站。
+4. 等 1～3 分鐘，打開 <https://ytt88.github.io/ytt-thesis/> 就能看到網站。
 
 ---
 
