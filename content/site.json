@@ -1,0 +1,33 @@
+{
+  "title": "YTT 碩論",
+  "subtitle": "碩士論文・與 Claude 的討論・修課筆記",
+  "repo": "ytt8/ytt-thesis",
+  "branch": "main",
+  "defaultTheme": "forest-sun",
+  "sections": [
+    {
+      "id": "01-thesis",
+      "title": "01 碩士論文",
+      "folder": "01-thesis",
+      "icon": "📖",
+      "description": "論文各章節的草稿與定稿，依章、節、小節分頁整理。"
+    },
+    {
+      "id": "02-claude-log",
+      "title": "02 與 Claude 討論記錄",
+      "folder": "02-claude-log",
+      "icon": "💬",
+      "description": "郭老師 AI 論文寫作討論群，以及其他與碩論相關的 AI 討論重點。"
+    },
+    {
+      "id": "03-courses",
+      "title": "03 修課",
+      "folder": "03-courses",
+      "icon": "🎓",
+      "description": "研究所修課的筆記、報告與課堂簡報。"
+    }
+  ],
+  "pages": [
+    { "id": "media-demo", "title": "影音與格式示範", "file": "media-demo.md", "icon": "🎬" }
+  ]
+}

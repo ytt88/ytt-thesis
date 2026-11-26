@@ -1,0 +1,112 @@
+{
+  "title": "03 修課",
+  "index": "index.md",
+  "pages": [
+    {
+      "id": "east-taiwan-history",
+      "title": "東臺灣歷史研究（114下）",
+      "file": "east-taiwan-history/index.md",
+      "children": [
+        {"id": "eth-w01", "title": "第 1 週 課程導論與參考書目", "file": "east-taiwan-history/w01.md"},
+        {"id": "eth-w02", "title": "第 2 週 東臺灣歷史發展的特性", "file": "east-taiwan-history/w02.md"},
+        {"id": "eth-w03", "title": "第 3 週 臺東線鐵道地名、歷史學與區域研究", "file": "east-taiwan-history/w03.md"},
+        {"id": "eth-w04", "title": "第 4 週 林玉茹〈歷史學與區域研究〉", "file": "east-taiwan-history/w04.md"},
+        {"id": "eth-w05", "title": "第 5 週 戰後東臺灣的政府出版品", "file": "east-taiwan-history/w05.md"},
+        {"id": "eth-w06", "title": "第 6 週 期末作業說明、十七世紀南勢阿美", "file": "east-taiwan-history/w06.md"},
+        {"id": "eth-w07", "title": "第 7 週 康培德、《臺東舊紀》", "file": "east-taiwan-history/w07.md"},
+        {"id": "eth-w08", "title": "第 8 週 《臺東舊紀》後半、書評示範", "file": "east-taiwan-history/w08.md"},
+        {"id": "eth-w09", "title": "第 9 週 書評範例、晚清後山駐軍與民庄", "file": "east-taiwan-history/w09.md"},
+        {"id": "eth-w10", "title": "第 10 週 後山民莊、日治東部移民政策", "file": "east-taiwan-history/w10.md"},
+        {"id": "eth-w11", "title": "第 11 週 日治時代的東臺灣研究會", "file": "east-taiwan-history/w11.md"},
+        {"id": "eth-w12", "title": "第 12 週 施添福〈第二臺灣〉（上）", "file": "east-taiwan-history/w12.md"},
+        {"id": "eth-w13", "title": "第 13 週 施添福〈第二臺灣〉（下）", "file": "east-taiwan-history/w13.md"},
+        {"id": "eth-w14", "title": "第 14 週 日治法令位階、島內移民事業", "file": "east-taiwan-history/w14.md"},
+        {"id": "eth-w15", "title": "第 15 週 同學期末報告、臺拓", "file": "east-taiwan-history/w15.md"},
+        {"id": "eth-final-report", "title": "期末報告：洛韶與他們的故事", "file": "east-taiwan-history/final-report.md"}
+      ]
+    },
+    {
+      "id": "project-design-2",
+      "title": "專題設計實務研討（二）（114下）",
+      "file": "project-design-2/index.md",
+      "children": [
+        {"id": "pd2-u01-religion", "title": "宗教與文化", "file": "project-design-2/u01-religion.md"},
+        {"id": "pd2-u02-spirituality", "title": "身心靈與文化", "file": "project-design-2/u02-spirituality.md"},
+        {"id": "pd2-u03-folklore", "title": "民俗與文化", "file": "project-design-2/u03-folklore.md"},
+        {"id": "pd2-u04-space", "title": "空間與文化", "file": "project-design-2/u04-space.md"},
+        {"id": "pd2-u05-travel", "title": "旅行與文化", "file": "project-design-2/u05-travel.md"},
+        {"id": "pd2-u06-body", "title": "身體與文化", "file": "project-design-2/u06-body.md"},
+        {"id": "pd2-u07-consumption", "title": "消費與文化", "file": "project-design-2/u07-consumption.md"},
+        {"id": "pd2-second-half", "title": "後半學期：研究方法與期末訪談", "file": "project-design-2/second-half.md"}
+      ]
+    },
+    {
+      "id": "regional-studies-topic",
+      "title": "區域研究專題（二）（114下）",
+      "file": "regional-studies-topic/index.md",
+      "children": [
+        {"id": "rst-lectures", "title": "每週課堂", "file": "regional-studies-topic/lectures.md"},
+        {"id": "rst-midterm", "title": "期中報告：評讀廖守臣東賽德克群遷徙研究", "file": "regional-studies-topic/midterm.md"},
+        {"id": "rst-fieldtrip", "title": "光復考察（2026-05-09）", "file": "regional-studies-topic/fieldtrip.md"},
+        {"id": "rst-final-report", "title": "期末報告：洛韶聚落地景生命史", "file": "regional-studies-topic/final-report.md"}
+      ]
+    },
+    {
+      "id": "regional-methods",
+      "title": "區域研究法（114下）",
+      "file": "regional-methods/index.md",
+      "children": [
+        {"id": "rrm-part1-gis", "title": "第一部分：圖資、閱讀與田野方法", "file": "regional-methods/part1-gis.md"},
+        {"id": "rrm-part2-anthropology", "title": "第二部分：文化人類學與區域研究", "file": "regional-methods/part2-anthropology.md"},
+        {"id": "rrm-fieldtrip", "title": "田野考察：光復與玉里走讀", "file": "regional-methods/fieldtrip.md"},
+        {"id": "rrm-final-report", "title": "期末報告", "file": "regional-methods/final-report.md"}
+      ]
+    },
+    {
+      "id": "spatial-humanities",
+      "title": "空間人文學（115上）",
+      "file": "spatial-humanities/index.md",
+      "children": [
+        {"id": "shu-weekly", "title": "每週課堂", "file": "spatial-humanities/weekly.md"},
+        {"id": "shu-module1", "title": "模組一：學習歷程與 AI 協作紀錄", "file": "spatial-humanities/module1.md"},
+        {"id": "shu-losao-practice", "title": "洛韶研究實作", "file": "spatial-humanities/losao-practice.md"},
+        {"id": "shu-guangfu-storymap", "title": "光復移地教學與故事地圖", "file": "spatial-humanities/guangfu-storymap.md"},
+        {"id": "shu-reading-sheets", "title": "文獻學習單（郭老師閱讀法）", "file": "spatial-humanities/reading-sheets.md"},
+        {"id": "shu-qgis", "title": "QGIS 實作", "file": "spatial-humanities/qgis.md"}
+      ]
+    },
+    {
+      "id": "folk-religion",
+      "title": "臺灣民間宗教信仰（115上）",
+      "file": "folk-religion/index.md",
+      "children": [
+        {"id": "frl-w02", "title": "W02 教派團體的發展", "file": "folk-religion/w02.md"},
+        {"id": "frl-w03", "title": "W03 修行", "file": "folk-religion/w03.md"},
+        {"id": "frl-w04", "title": "W04 神聖空間與道場", "file": "folk-religion/w04.md"},
+        {"id": "frl-w05", "title": "W05 神明信仰", "file": "folk-religion/w05.md"},
+        {"id": "frl-w07", "title": "W07 幽冥信仰", "file": "folk-religion/w07.md"},
+        {"id": "frl-w08", "title": "W08 靈媒", "file": "folk-religion/w08.md"},
+        {"id": "frl-w09", "title": "W09 宗教儀式", "file": "folk-religion/w09.md"},
+        {"id": "frl-w12", "title": "W12 物質象徵與信仰", "file": "folk-religion/w12.md"},
+        {"id": "frl-final", "title": "期末作業：度化與祝福儀式設計", "file": "folk-religion/final.md"}
+      ]
+    },
+    {
+      "id": "research-seminar",
+      "title": "專題研究討論（115上）",
+      "file": "research-seminar/index.md",
+      "children": [
+        {"id": "rsm-w02", "title": "W2 做什麼研究？", "file": "research-seminar/w02.md"},
+        {"id": "rsm-w03", "title": "W3 如何閱讀期刊與研究論文", "file": "research-seminar/w03.md"},
+        {"id": "rsm-w04", "title": "W4 文獻回顧怎麼寫", "file": "research-seminar/w04.md"},
+        {"id": "rsm-w05", "title": "W5 怎麼與人互動", "file": "research-seminar/w05.md"},
+        {"id": "rsm-w06", "title": "W6 科技與研究", "file": "research-seminar/w06.md"},
+        {"id": "rsm-w08", "title": "W8 研究中的倫理、政治與情感", "file": "research-seminar/w08.md"},
+        {"id": "rsm-w09", "title": "W9 期中報告：回首洛韶", "file": "research-seminar/w09.md"},
+        {"id": "rsm-w10", "title": "W10 史學方法與論文架構", "file": "research-seminar/w10.md"},
+        {"id": "rsm-lit-review", "title": "W3 作業：三篇文獻回顧", "file": "research-seminar/lit-review.md"},
+        {"id": "rsm-final-plan", "title": "期末研究計畫書", "file": "research-seminar/final-plan.md"}
+      ]
+    }
+  ]
+}

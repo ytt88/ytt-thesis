@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="forest-sun">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YTT 碩論</title>
+  <meta name="description" content="YTT 的碩士論文、與 Claude 的討論記錄與修課筆記">
+  <meta name="theme-color" content="#eef2de">
+  <script>
+    /* 盡早套用使用者上次選的風格，避免畫面閃爍 */
+    (function () {
+      try {
+        var t = window.localStorage.getItem('ytt-theme');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+        if (window.localStorage.getItem('ytt-nav-collapsed') === '1') document.documentElement.className += ' pre-nav-collapsed';
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- 水彩暈染邊緣用的 SVG 濾鏡（不需外部圖片） -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <filter id="wc-edge" x="-4%" y="-4%" width="108%" height="108%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.022" numOctaves="3" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="11" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="wc-soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="2" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+
+  <div class="sunlight" aria-hidden="true"></div>
+  <div class="fireflies" aria-hidden="true">
+    <i style="left:8%;top:72%;--d:9s;--x:40px;--y:-60px"></i>
+    <i style="left:18%;top:30%;--d:12s;--x:-30px;--y:50px"></i>
+    <i style="left:33%;top:85%;--d:10s;--x:60px;--y:-40px"></i>
+    <i style="left:52%;top:20%;--d:14s;--x:-50px;--y:40px"></i>
+    <i style="left:64%;top:66%;--d:11s;--x:30px;--y:-70px"></i>
+    <i style="left:78%;top:40%;--d:13s;--x:-40px;--y:-30px"></i>
+    <i style="left:88%;top:80%;--d:9.5s;--x:-60px;--y:-50px"></i>
+    <i style="left:94%;top:15%;--d:15s;--x:-30px;--y:60px"></i>
+    <i style="left:44%;top:52%;--d:16s;--x:50px;--y:30px"></i>
+    <i style="left:4%;top:12%;--d:12.5s;--x:40px;--y:40px"></i>
+  </div>
+
+  <header class="topbar">
+    <button id="navToggle" class="icon-btn" type="button" aria-label="開關目錄" aria-controls="sidebar" aria-expanded="true">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+    </button>
+    <a class="brand" href="#/">
+      <svg class="brand-sun" viewBox="0 0 40 40" width="34" height="34" aria-hidden="true">
+        <g class="rays" stroke-linecap="round" stroke-width="2.4">
+          <path d="M20 2v5M20 33v5M2 20h5M33 20h5M7.3 7.3l3.5 3.5M29.2 29.2l3.5 3.5M7.3 32.7l3.5-3.5M29.2 10.8l3.5-3.5"/>
+        </g>
+        <circle cx="20" cy="20" r="9" class="core"/>
+        <path d="M12 26c3-5 6-7 8-7s5 2 8 7" class="leaf" fill="none" stroke-width="2"/>
+      </svg>
+      <span class="brand-text">
+        <span id="siteTitle" class="brand-title">YTT 碩論</span>
+        <span id="siteSubtitle" class="brand-sub"></span>
+      </span>
+    </a>
+    <div class="topbar-spacer"></div>
+    <div class="theme-picker">
+      <button id="themeBtn" class="btn theme-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="themeMenu" title="切換網站風格">
+        <span class="sw" id="themeBtnSwatch" aria-hidden="true"></span>
+        <span class="theme-btn-label">風格：</span><span id="themeBtnName">森林陽光</span>
+        <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+      </button>
+      <div id="themeMenu" class="theme-menu" role="menu" hidden></div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav id="sidebar" class="sidebar" aria-label="網站目錄">
+      <div class="side-head">目錄</div>
+      <div id="navTree"><p class="muted small">載入中…</p></div>
+    </nav>
+    <div class="backdrop" id="backdrop"></div>
+    <main id="main" class="main" tabindex="-1">
+      <div class="loading">🌿 載入中…</div>
+    </main>
+  </div>
+
+  <noscript><p style="padding:2rem">本網站需要開啟 JavaScript 才能顯示內容。</p></noscript>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

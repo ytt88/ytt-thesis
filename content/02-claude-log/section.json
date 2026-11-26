@@ -1,0 +1,9 @@
+{
+  "title": "02 與 Claude 討論記錄",
+  "index": "index.md",
+  "description": "郭老師 AI 論文寫作討論群，以及其他與碩論相關的 AI 討論重點。",
+  "pages": [
+    { "id": "kuo-group", "title": "郭老師 AI 論文寫作討論群", "file": "kuo-group.md" },
+    { "id": "other", "title": "其他碩論相關討論", "file": "other.md" }
+  ]
+}
